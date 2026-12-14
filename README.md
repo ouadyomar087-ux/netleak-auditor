@@ -23,5 +23,5 @@ netleak-auditor/
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/ouadyomar087/netleak-auditor.git](https://github.com/ouadyomar087/netleak-auditor.git)
+   git clone [https://github.com/ouadyomar087-ux/netleak-auditor.git](https://github.com/ouadyomar087-ux/netleak-auditor.git)
    cd netleak-auditor
