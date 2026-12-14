@@ -19,9 +19,4 @@ netleak-auditor/
 ├── samples/            # Sample .pcapng capture files
 └── .gitignore
 
-## Setup
 
-1. **Clone the repository**
-   ```bash
-   git clone [https://github.com/ouadyomar087-ux/netleak-auditor.git](https://github.com/ouadyomar087-ux/netleak-auditor.git)
-   cd netleak-auditor
