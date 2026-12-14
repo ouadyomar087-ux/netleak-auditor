@@ -1,4 +1,3 @@
-@"
 # netleak-auditor
 
 A modular Python command-line network packet auditing tool built with **Scapy** to inspect `.pcapng` packet captures for common network security threats and exposure indicators.
@@ -12,11 +11,10 @@ A modular Python command-line network packet auditing tool built with **Scapy** 
 
 ## Project Structure
 
+```text
 netleak-auditor/
 ├── auditor.py          # CLI entry point for auditing .pcapng files
 ├── rules.py            # Modular Scapy packet inspection rules
 ├── requirements.txt    # Python dependencies
 ├── samples/            # Sample .pcapng capture files
 └── .gitignore
-
-
